@@ -1,0 +1,15 @@
+transformers
+datasets
+evaluate
+streamlit
+opencv-python
+ray[serve]
+accelerate
+tensorboardX
+nltk
+python-multipart
+
+opencv-python==4.9.0.80
+fastapi>=0.75.2
+uvicorn
+loguru

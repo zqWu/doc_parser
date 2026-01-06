@@ -1,0 +1,14 @@
+######## 阶段  构建环境 ########
+FROM doc_parser_ocr:builder_stage1 as builder
+
+# 安装 cudnn 8.4.1
+COPY cudnn8_4_1/include/* /usr/local/cuda/include
+COPY cudnn8_4_1/lib/libcudnn* /usr/local/cuda/lib64
+RUN chmod a+r /usr/local/cuda/include/cudnn*
+RUN chmod a+r /usr/local/cuda/lib64/libcudnn*
+
+
+######## 阶段  构建环境 ########
+# docker build -f Dockerfile_builder_stage2 --target builder -t doc_parser_ocr:builder_stage2 .
+# docker run -ti --rm doc_parser_ocr:builder_stage2 cat /usr/local/cuda/include/cudnn_version.h | grep CUDNN_MAJOR -A 2
+# docker run -ti --rm doc_parser_ocr:builder_stage2

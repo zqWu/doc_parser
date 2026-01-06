@@ -1,0 +1,6 @@
+"bbox": [  22.1,  606.3,  969.8, 1094.5], "score": 0.984, "class": "Table"
+"bbox": [  25.1,   83.4,  949.4,  419.9], "score": 0.970, "class": "Table"
+"bbox": [ 115.9,  496.1,  503.1,  521.2], "score": 0.598, "class": "List-item"
+"bbox": [  33.6, 1138.8,  469.7, 1243.1], "score": 0.596, "class": "Formula"
+"bbox": [ 301.7,   40.1,  669.8,   69.2], "score": 0.605, "class": "Caption"
+"bbox": [ 157.2,  566.9,  850.5,  598.0], "score": 0.234, "class": "List-item"

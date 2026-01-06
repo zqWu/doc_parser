@@ -1,0 +1,19 @@
+name: doc_parser_ocr
+channels:
+  - defaults
+  - pytorch
+  - conda-forge
+  - cudistas
+dependencies:
+  - python=3.7
+  - pip
+  - conda-forge::cudatoolkit=11.7
+  - deepmodeling::cudnn=8.4.0.27
+  - pip:
+    - paddlepaddle-gpu==2.6.0.post117
+    - PyMuPDF==1.20.2
+    - paddleocr==2.7.0.3
+    - uvicorn==0.24.0.post1
+    - python-multipart==0.0.6
+    - fastapi==0.104.1
+    - requests

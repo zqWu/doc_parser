@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Viewer</title>
+    <link rel="stylesheet" href="./vendor/handsontable.full.min.css">
+    <script src="./vendor/jquery-3.7.1.min.js"></script>
+    <script src="./vendor/handsontable.full.min.js"></script>
+</head>
+<body>
+
+<div>
+    <label for="file_input">选择表格图片文件 或 ctrl+v表格图片:</label>
+    <input id="file_input" type="file" name="file_input" accept="image/png, image/jpeg, image/jpg"/>
+</div>
+
+<div id="img_show"></div>
+
+<div id="hot_container"> </div>
+
+<div> <button id="check_html">check_html</button> </div>
+
+<div id="result_html"></div>
+
+<script src="index.js"></script>
+</body>
+</html>

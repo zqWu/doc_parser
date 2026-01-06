@@ -1,0 +1,33 @@
+name: doc_parser_layout
+# cuda 12.0
+channels:
+  - defaults
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.8
+#  - jrakhmonov::pytorch=1.9.0
+#  - malfet::torchvision=0.10.0
+  - pip:
+#    - torch==1.9.0+cu111
+#    - torchvision==0.10.0+cu111
+#      pip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+    - timm==0.5.4
+    - opencv-python==4.6.0.66
+    - blobfile
+    - mypy
+    - numpy==1.23.1
+    - pytest
+    - requests
+    - einops
+    - tensorboardX
+    - deepspeed==0.4.0
+    - scipy
+    - shapely==2.0.2
+    - setuptools==59.5.0
+    - fastapi==0.104.1
+    - uvicorn==0.24.0.post1
+    - python-multipart==0.0.6
+    - Pillow==9.5.0
+    - boto3
+    - PyMuPDF==1.20.2

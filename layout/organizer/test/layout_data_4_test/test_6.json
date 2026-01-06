@@ -1,0 +1,5 @@
+"bbox": [1408.9, 2196.3, 1487.8, 2223.7], "score": 0.993, "class": "Page-footer"
+"bbox": [ 244.6, 2195.1,  597.4, 2223.9], "score": 0.989, "class": "Page-footer"
+"bbox": [ 140.7,  202.6, 1522.5, 1149.8], "score": 0.985, "class": "Table"
+"bbox": [1242.2,  127.7, 1525.4,  162.2], "score": 0.658, "class": "Page-header"
+"bbox": [ 141.9,   78.4,  738.8,  161.6], "score": 0.275, "class": "Page-header"

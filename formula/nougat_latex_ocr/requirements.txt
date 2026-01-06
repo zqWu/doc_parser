@@ -1,0 +1,8 @@
+transformers>=4.34.0
+Pillow
+python-Levenshtein
+python-multipart
+
+fastapi>=0.75.2
+uvicorn
+loguru

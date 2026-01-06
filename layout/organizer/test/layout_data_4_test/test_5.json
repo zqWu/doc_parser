@@ -1,0 +1,7 @@
+"bbox": [  22.8,  512.9,  810.9,  916.4], "score": 0.982, "class": "Table"
+"bbox": [  24.3,   73.6,  792.7,  336.0], "score": 0.946, "class": "Table"
+"bbox": [  98.9,  419.3,  421.8,  439.1], "score": 0.691, "class": "List-item"
+"bbox": [ 134.1,  477.9,  700.8,  502.9], "score": 0.239, "class": "List-item"
+"bbox": [  68.8,  350.4,  789.5,  405.7], "score": 0.222, "class": "List-item"
+"bbox": [ 253.9,   40.4,  546.5,   61.8], "score": 0.499, "class": "Section-header"
+"bbox": [ 715.9,  488.8,  801.0,  502.9], "score": 0.323, "class": "Text"
